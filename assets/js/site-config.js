@@ -7,7 +7,7 @@
 window.MIAO_CONFIG = {
   // 9.9 元体验包购买链接（闲鱼商品链接 / 微信小店 / 面包多 等第三方平台）
   // 例：'https://h5.m.taobao.com/awp/core/detail.htm?id=xxxx'（闲鱼）或 'https://m.tb.cn/xxxx'
-  buyTrialUrl: '',
+  buyTrialUrl: 'https://www.goofish.com/item?id=1110249327036',
   // 体验包正式价（仅用于展示，页面文案默认 9.9）
   trialPrice: '9.9',
   trialOriginPrice: '29.9',
