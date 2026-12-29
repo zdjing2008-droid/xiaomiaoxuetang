@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>资源导航 · 小苗学堂</title>
+  <meta name="description" content="按学科、年级、类型筛选全网优质免费小学学习资源，点开直达官方入口。">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-base="../" data-page="resources">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section" style="padding-bottom:20px;">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">资源导航</span>
+          <h2>全网优质免费学习资源，一网打尽</h2>
+          <p>已按学科整理并标注适用年级、类型与免费程度。点击卡片即可跳转到官方站点学习。</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-row">
+            <span class="filter-label">学段</span>
+            <div class="filter-chips" id="stageFilter"></div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-label">学科</span>
+            <div class="filter-chips" id="subjectFilter"></div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-label">年级</span>
+            <div class="filter-chips" id="gradeFilter"></div>
+            <span class="filter-label" style="margin-left:16px;">类型</span>
+            <div class="filter-chips" id="typeFilter"></div>
+          </div>
+          <div class="filter-row">
+            <div class="search-box">
+              <span class="ico">🔎</span>
+              <input type="text" id="searchInput" placeholder="搜索资源名称、标签，如“古诗”“口算”“编程”">
+            </div>
+            <button class="btn btn-ghost btn-sm" id="favOnlyBtn">只看收藏 ♥</button>
+            <button class="btn btn-ghost btn-sm" id="resetBtn">重置</button>
+          </div>
+        </div>
+
+        <div class="result-count" id="resultCount"></div>
+        <div class="resource-grid" id="resourceList"></div>
+        <div class="empty-state" id="emptyState" style="display:none;">
+          <div class="emj">🔍</div>
+          <p>没有找到符合条件的资源，换个筛选条件试试～</p>
+        </div>
+
+        <div class="notice" style="margin-top:28px;">
+          ⚠️ 说明：本页为外部资源导航，链接均指向第三方官方站点，内容与版权归其所有。若发现失效或不当内容，欢迎通过“使用指南”页反馈，我们会及时审核处理。建议家长陪同孩子首次访问。
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../data/resources.js"></script>
+  <script src="../assets/js/site-config.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/resources.js"></script>
+</body>
+</html>

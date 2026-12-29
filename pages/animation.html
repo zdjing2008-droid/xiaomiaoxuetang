@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>思维方法与母题动画讲解 · 小苗学堂</title>
+  <meta name="description" content="十大数学思维方法、速算技巧、韦神五步法，以及鸡兔同笼、相遇问题、和差问题等经典母题，用图形法分步动画演示解题思路。">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-base="../" data-page="animation">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section" style="padding-bottom:20px;">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">母题动画讲解</span>
+          <h2>把解题思路，一步一步“演”给你看</h2>
+          <p>共 18 节课：经典母题（鸡兔同笼、相遇、和差、等式代换、数列）＋ 十大思维方法（有序思考、转化、逆向、等量代换、一一对应、最坏情况、空间想象等）＋ 速算技巧 ＋ 韦神五步法。用图形法分步动画演示，可播放、单步、回看、重播，帮助孩子理解“为什么这样算”。</p>
+        </div>
+
+        <div class="lesson-shell">
+          <aside class="panel lesson-list" id="lessonList"></aside>
+
+          <section class="stage-panel">
+            <div class="stage-head">
+              <div>
+                <h3 id="lessonTitle">—</h3>
+                <div id="lessonSub" style="font-size:13px;color:var(--c-text-3);"></div>
+              </div>
+              <span class="badge" id="lessonBadge">数学</span>
+            </div>
+            <div id="lessonQuestion" style="padding:16px 24px;background:var(--c-amber-soft);font-size:14.5px;line-height:1.75;border-bottom:1px solid var(--c-border);"></div>
+            <div class="stage-svg-wrap">
+              <svg id="stage" viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="母题动画演示区">
+                <rect width="800" height="460" fill="#ffffff"></rect>
+                <g id="scene"></g>
+              </svg>
+            </div>
+            <div class="narration">
+              <div class="n-step" id="narrationStep">第 1 步</div>
+              <div class="n-text" id="narrationText"></div>
+            </div>
+            <div class="controls">
+              <button class="ctrl-btn" id="prevBtn">◀ 上一步</button>
+              <button class="ctrl-btn main" id="playBtn">▶ 播放</button>
+              <button class="ctrl-btn" id="nextBtn">下一步 ▶</button>
+              <button class="ctrl-btn" id="replayBtn">↻ 重播</button>
+              <div class="spacer"></div>
+              <div class="step-dots" id="stepDots"></div>
+              <button class="ctrl-btn" id="speechBtn" title="语音朗读讲解">🔊 朗读：关</button>
+            </div>
+          </section>
+        </div>
+
+        <div class="notice" style="margin-top:24px;">
+          💡 使用建议：先点击“播放”整体看一遍，再点“上一步/下一步”逐帧理解每一步的图形变化。低年级同学可在家长陪同下使用“朗读”功能。
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../assets/js/site-config.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../data/voice-scripts.js"></script>
+  <script src="../assets/audio/manifest.js"></script>
+  <script src="../assets/js/sfx.js"></script>
+  <script src="../assets/js/lessons-extra.js"></script>
+  <script src="../assets/js/animation.js"></script>
+</body>
+</html>

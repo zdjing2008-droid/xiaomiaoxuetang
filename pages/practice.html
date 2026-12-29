@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>练习中心 · 小苗学堂</title>
+  <meta name="description" content="按学科与年级分层练习，即时判分与解析，另有口算速算计时挑战与自动错题本。">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-base="../" data-page="practice">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section" style="padding-bottom:20px;">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">练习中心</span>
+          <h2>边学边练，学完马上巩固</h2>
+          <p>选择学科与年级开始，做完立即判分并给出解析；做错的题会自动进入错题本。</p>
+        </div>
+
+        <div class="practice-shell">
+          <!-- 左侧设置 -->
+          <aside>
+            <div class="panel practice-setup">
+              <div class="panel-title">🎛️ 练习设置</div>
+
+              <div class="field">
+                <label>练习模式</label>
+                <div class="pill-tabs" id="modeTabs" style="width:100%;">
+                  <button data-mode="bank" class="active" style="flex:1;">题库练习</button>
+                  <button data-mode="oral" style="flex:1;">口算速算</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>学段</label>
+                <div class="picker" id="stagePicker"></div>
+              </div>
+
+              <div class="field">
+                <label>学科</label>
+                <div class="picker" id="subjectPicker"></div>
+              </div>
+
+              <div class="field">
+                <label>年级</label>
+                <div class="picker" id="gradePicker"></div>
+              </div>
+
+              <div class="field" id="oralTypeField" style="display:none;">
+                <label>口算类型</label>
+                <div class="picker" id="oralTypePicker"></div>
+              </div>
+
+              <button class="btn btn-primary btn-block" id="startBtn" style="margin-top:6px;">开始练习 🚀</button>
+            </div>
+
+            <div class="panel" style="margin-top:20px;">
+              <div class="panel-title">📕 错题本 <span id="wrongCount" style="font-size:13px;color:var(--c-text-3);font-weight:600;"></span></div>
+              <div id="wrongbook"></div>
+              <button class="btn btn-ghost btn-sm btn-block" id="clearWrongBtn" style="margin-top:8px;">清空错题本</button>
+            </div>
+          </aside>
+
+          <!-- 右侧主区 -->
+          <section>
+            <div class="panel" id="mainPanel">
+              <div class="empty-state">
+                <div class="emj">🎒</div>
+                <p>在左侧选好学科和年级，点击“开始练习”吧！</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../data/problems.js"></script>
+  <script src="../assets/js/site-config.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/practice.js"></script>
+</body>
+</html>

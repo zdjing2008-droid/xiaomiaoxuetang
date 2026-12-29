@@ -1,0 +1,1 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="zh-CN"><voice name="zh-CN-YunxiaNeural"><mstts:express-as style="cheerful" styledegree="1.6">验证一下：40 加 60 是 100，60 减 40 是 20，全对，漂亮！</mstts:express-as><break time="150ms"/></voice></speak>

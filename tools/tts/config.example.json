@@ -1,0 +1,8 @@
+{
+  "provider": "azure",
+  "azure": {
+    "key": "在此填入你的 Azure Speech Key（Azure 门户 → 语音服务 → 密钥）",
+    "region": "eastasia"
+  },
+  "voice": "zh-CN-XiaoxiaoNeural"
+}

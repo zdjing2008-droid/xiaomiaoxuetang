@@ -1,0 +1,38 @@
+[
+  {
+    "id": "064211591a0648b78b16ee688e933911",
+    "userID": "hw020616510",
+    "domainID": "hw020616510",
+    "type": "Language preference",
+    "content": "prefers interacting in Chinese",
+    "remark": "new",
+    "namespace": "DevMate",
+    "createTime": "2026-12-29T07:43:01.583Z",
+    "updateTime": "2026-12-29T07:43:01.583Z",
+    "isDeleted": false
+  },
+  {
+    "id": "1ff3cef3bd2843179e5a295c69632a58",
+    "userID": "hw020616510",
+    "domainID": "hw020616510",
+    "type": "Role setting",
+    "content": "会明确要求AI扮演特定角色，如“增长与商业化顾问”",
+    "remark": "new",
+    "namespace": "DevMate",
+    "createTime": "2026-12-29T11:56:15.627Z",
+    "updateTime": "2026-12-29T11:56:15.627Z",
+    "isDeleted": false
+  },
+  {
+    "id": "60057cc90a7441bf8add6b7f4be6a8bd",
+    "userID": "hw020616510",
+    "domainID": "hw020616510",
+    "type": "Explanation preference",
+    "content": "偏好直接实现或给出可落地内容，而非仅停留在解释层面",
+    "remark": "new",
+    "namespace": "DevMate",
+    "createTime": "2026-12-29T11:56:15.633Z",
+    "updateTime": "2026-12-29T11:56:15.633Z",
+    "isDeleted": false
+  }
+]

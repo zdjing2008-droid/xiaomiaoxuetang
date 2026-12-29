@@ -1,0 +1,17 @@
+node_modules/
+
+# 本地私有配置（含 TTS Key，禁止提交）
+tools/tts/config.json
+*.local.*
+.env
+.env.*
+
+# LLM 润色产物与提示词（按需审阅后再决定是否提交）
+data/voice-scripts.polished.js
+tools/tts/polish-prompt.md
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 说明：assets/audio/ 下的 mp3 与 manifest.js/json 需随站部署，请勿忽略

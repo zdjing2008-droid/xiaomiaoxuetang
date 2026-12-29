@@ -1,0 +1,1 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="zh-CN"><voice name="zh-CN-XiaoxiaoNeural"><mstts:express-as style="cheerful" styledegree="1.6">换个眼光：每条线段对应唯一的一对端点，每对端点也只画一条线段，这就是一一对应。</mstts:express-as></voice></speak>
