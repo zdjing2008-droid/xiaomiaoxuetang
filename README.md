@@ -45,7 +45,8 @@
 │  ├─ animation.html          思维方法 / 速算 / 母题动画（共 18 节，含分组列表）
 │  ├─ lessons.html            动画微课目录（18 节，SEO 静态页）
 │  ├─ lessons/<id>.html       18 节独立 SEO 落地页（自动生成，勿手改）
-│  ├─ free.html               免费领《数学思维·打印讲义》样张（留资钩子页）
+│  ├─ free.html               免费看《数学思维·打印讲义》样张（说明页）
+│  ├─ handout-sample.html     免费 2 页样张（在线可打印，A4 黑白友好）
 │  ├─ trial.html              9.9 元体验包 / 打印资料包落地页
 │  ├─ privacy.html            隐私政策
 │  ├─ disclaimer.html         免责声明
@@ -55,7 +56,7 @@
 │  ├─ css/style.css
 │  ├─ img/                    favicon.svg、lead-qr-placeholder.svg（二维码占位图）
 │  └─ js/  main.js / resources.js / practice.js / animation.js / lessons-extra.js
-│          site-config.js（站点/微信/价格配置）· analytics.js（埋点）· offer.js（钩子页交互）
+│          site-config.js（站点/价格/购买链接配置）· analytics.js（埋点）· offer.js（体验包页交互）
 ├─ data/
 │  ├─ resources.js            结构化资源库（含 stage 字段）
 │  └─ problems.js             结构化题库（小学/初中/高中）
@@ -115,8 +116,8 @@
   - 事件：`page_view` / `cta_click` / `lesson_start` / `lesson_complete` / `practice_start` / `practice_done` / `lead`
   - 页面元素加 `data-cta="id"` + `data-detail="说明"` 即自动记录点击；课程播放/练习开始与完成已在 `animation.js`、`practice.js` 内埋点
   - 调试：浏览器控制台执行 `window.__miaoEvents` 或 `MiaoTrack.all()` 查看事件
-  - 上报目标（可选）：在 `assets/js/site-config.js` 的 `analytics` 中填 `baiduHmId`（百度统计）/ `ga4Id`（GA4）/ `endpoint`（自建接口）；站点微信/二维码/体验包价格/购买链接也在该文件统一维护
-- **转化钩子**：首页与页头 CTA → `pages/free.html`（领取讲义样张、复制微信号、`lead` 事件）；`pages/trial.html` 为 9.9 元体验包落地页（改价/改文案集中在 `site-config.js`）
+  - 上报目标（可选）：在 `assets/js/site-config.js` 的 `analytics` 中填 `baiduHmId`（百度统计）/ `ga4Id`（GA4）/ `endpoint`（自建接口）；体验包价格/购买链接也在该文件统一维护
+- **转化路径**：首页与页头 CTA → `pages/free.html` → `pages/handout-sample.html`（2 页免费样张，打开即看/直接打印，无需加微信、无需注册）→ `pages/trial.html`（9.9 元体验包落地页，`buyTrialUrl` 填第三方平台购买链接，改价/改文案集中在 `site-config.js`）。付费完整讲义源文件放在本地 `deliverables/`（已 gitignore，不随站点公开）
 - **合规页**：`privacy.html` / `disclaimer.html` / `copyright.html`，已接入全站页脚；上线 ICP 备案后请把备案号补进 `site-config.js`（如启用）。
 
 ## 隐私

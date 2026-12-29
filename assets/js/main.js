@@ -43,7 +43,7 @@
           </a>
           <div class="nav-links" id="navLinks">${links}</div>
           <div class="nav-right">
-            <a class="btn btn-primary btn-sm" href="${BASE}pages/free.html" data-cta="header_free_lesson">免费领讲义</a>
+            <a class="btn btn-primary btn-sm" href="${BASE}pages/free.html" data-cta="header_free_lesson">免费看样张</a>
             <button class="nav-burger" id="navBurger" aria-label="菜单">☰</button>
           </div>
         </nav>
@@ -70,7 +70,7 @@
             <a href="${BASE}pages/resources.html">资源导航</a>
             <a href="${BASE}pages/practice.html">练习中心</a>
             <a href="${BASE}pages/animation.html">母题动画</a>
-            <a href="${BASE}pages/free.html">免费领讲义</a>
+            <a href="${BASE}pages/free.html">免费看样张</a>
             <a href="${BASE}pages/trial.html">9.9 元体验包</a>
           </div>
           <div class="footer-col"><h4>学段</h4>

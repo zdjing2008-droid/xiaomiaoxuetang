@@ -202,9 +202,9 @@ function lessonPage(l) {
 
           <div class="cta-box">
             <h3>需要可打印的讲义？</h3>
-            <p>加微信免费领《数学思维·打印讲义》样张（PDF）；也可以直接看 9.9 元体验包：1 个专题 6 节动画 + 完整讲义 + 10 道分层练习。</p>
+            <p>先免费看《数学思维·打印讲义》2 页样张（在线可打印）；也可以直接看 9.9 元体验包：1 个专题 6 步动画精讲 + 8 页完整讲义 + 10 道分层练习。</p>
             <div class="btns">
-              <a class="btn btn-amber" href="../free.html" data-cta="lesson_free_lesson" data-detail="${escAttr(l.key)}">免费领讲义样张</a>
+              <a class="btn btn-amber" href="../free.html" data-cta="lesson_free_lesson" data-detail="${escAttr(l.key)}">免费看讲义样张</a>
               <a class="btn btn-primary" href="../trial.html" data-cta="lesson_trial" data-detail="${escAttr(l.key)}">9.9 元体验包详情</a>
             </div>
           </div>
@@ -267,9 +267,9 @@ function lessonsIndexPage() {
         </div>`).join('')}
         <div class="cta-box" style="margin-top:30px;">
           <h3>想要可打印的讲义和练习？</h3>
-          <p>先免费领一份《数学思维·打印讲义》样张，或者看看 9.9 元体验包。</p>
+          <p>先免费看一份《数学思维·打印讲义》样张，或者看看 9.9 元体验包。</p>
           <div class="btns">
-            <a class="btn btn-amber" href="free.html" data-cta="toc_free_lesson">免费领讲义样张</a>
+            <a class="btn btn-amber" href="free.html" data-cta="toc_free_lesson">免费看讲义样张</a>
             <a class="btn btn-primary" href="trial.html" data-cta="toc_trial">9.9 元体验包详情</a>
           </div>
         </div>
@@ -297,6 +297,7 @@ function sitemap() {
     ['/pages/resources.html', '0.7', 'weekly'],
     ['/pages/trial.html', '0.7', 'monthly'],
     ['/pages/free.html', '0.7', 'monthly'],
+    ['/pages/handout-sample.html', '0.7', 'monthly'],
     ['/pages/about.html', '0.4', 'monthly'],
     ['/pages/privacy.html', '0.2', 'yearly'],
     ['/pages/disclaimer.html', '0.2', 'yearly'],

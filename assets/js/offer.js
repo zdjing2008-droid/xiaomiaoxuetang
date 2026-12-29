@@ -31,7 +31,7 @@
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  // 购买按钮：有链接则新窗口打开；没有则引导加微信
+  // 购买按钮：有链接则新窗口打开；没有则滚动到领取/购买说明区
   $$('[data-buy-trial]').forEach(function (btn) {
     btn.addEventListener('click', function (e) {
       if (C.buyTrialUrl) {
@@ -41,8 +41,8 @@
         return; // 让默认跳转发生（cta_click 由 analytics.js 记录）
       }
       e.preventDefault();
-      toast('购买链接即将上线，先加微信领「上架通知」～');
-      track('cta_click', { cta: 'buy_trial_fallback', detail: '购买链接未配置，引导加微信' });
+      toast('购买链接即将上线，可以先看免费样张～');
+      track('cta_click', { cta: 'buy_trial_fallback', detail: '购买链接未配置，引导看免费样张' });
       scrollToLead();
     });
   });

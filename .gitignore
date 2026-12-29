@@ -10,6 +10,9 @@ tools/tts/config.json
 data/voice-scripts.polished.js
 tools/tts/polish-prompt.md
 
+# 付费交付物（讲义源文件，只在本机打印成 PDF 后上传第三方平台，不进公开仓库）
+deliverables/
+
 # 系统
 .DS_Store
 Thumbs.db
