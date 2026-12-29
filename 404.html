@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>页面走丢了 · 小苗学堂</title>
+  <meta name="robots" content="noindex,follow">
+  <script>
+    /* 404 页可能被任意深层路径触发：先写入 <base>，让所有相对路径都回到站点根目录。
+       GitHub Pages 项目站点在 /xiaomiaoxuetang/ 子路径下；以后绑定自有域名（根路径）也能自动适配 */
+    (function () {
+      var p = location.pathname || '';
+      var b = p.indexOf('/xiaomiaoxuetang/') === 0 ? '/xiaomiaoxuetang/' : '/';
+      window.__base404 = b;
+      document.write('<base href="' + b + '">');
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="404">
+  <script>document.body.setAttribute('data-base', window.__base404 || '/');</script>
+  <div id="site-header"></div>
+
+  <section class="section" style="padding:72px 0 88px;">
+    <div class="wrap" style="max-width:640px;text-align:center;">
+      <div style="font-size:72px;line-height:1;font-weight:800;color:#2f6fed;letter-spacing:2px;">404</div>
+      <h1 style="font-size:26px;margin:18px 0 10px;">这个页面走丢了</h1>
+      <p style="color:#5b6478;line-height:1.9;margin:0 0 26px;">
+        可能是链接写错了，或者页面搬家了。别担心，你可以回到首页，或者直接去看 18 节免费动画微课。
+      </p>
+      <div class="hero-cta" style="justify-content:center;display:flex;gap:12px;flex-wrap:wrap;">
+        <a class="btn btn-primary" href="index.html">返回首页</a>
+        <a class="btn btn-amber" href="pages/lessons.html">看动画微课</a>
+        <a class="btn btn-ghost" href="pages/practice.html">去练习中心</a>
+      </div>
+      <p style="margin-top:28px;font-size:14px;color:#8a93a6;">
+        想领免费打印讲义？<a href="pages/free.html" style="color:#2f6fed;">点这里</a>
+      </p>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
