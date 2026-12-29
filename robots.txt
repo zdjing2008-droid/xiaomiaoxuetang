@@ -3,4 +3,4 @@ Allow: /
 Disallow: /tools/
 Disallow: /docs/
 
-Sitemap: https://xiaomiaoxuetang.example/sitemap.xml
+Sitemap: https://zdjing2008-droid.github.io/xiaomiaoxuetang/sitemap.xml
